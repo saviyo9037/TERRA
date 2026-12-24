@@ -2,7 +2,7 @@
 
 An original luxury real-estate frontend concept for Kerala, built to demonstrate modern interface architecture, responsive design, motion and interactive 3D.
 
-**[Live demo (current)](https://terra-form-estates.lacyash9.chatgpt.site)** · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md) · [Deployment](docs/DEPLOYMENT.md)
+**[Live demo (Vercel)](https://terra-form-estates.vercel.app)** · [Alternate demo](https://terra-form-estates.lacyash9.chatgpt.site) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md) · [Deployment](docs/DEPLOYMENT.md)
 
 ![TERRA / FORM architectural concept](public/assets/hero.webp)
 
